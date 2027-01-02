@@ -610,6 +610,18 @@ function render(): void {
               </ul>
             </div>
           </div>
+
+          <div class="card" style="margin-top: 20px; border-color: rgba(34, 197, 94, 0.35);">
+            <div class="project-tag-row">
+              <span class="badge badge-green">${t.certs.oss.badge}</span>
+              <span class="badge">isError=true</span>
+              <span class="badge">driverCalls=0</span>
+              <span class="badge">70/70 recipes</span>
+            </div>
+            <h3 style="font-size: 1.16rem; font-weight: 700; margin-bottom: 8px;">${t.certs.oss.title}</h3>
+            <p class="project-desc" style="margin-bottom: 16px;">${t.certs.oss.desc}</p>
+            <a class="btn btn-secondary btn-sm" href="https://github.com/rajudandigam/agent-inspect/pull/677" target="_blank" rel="noopener noreferrer">${t.certs.oss.cta} ↗</a>
+          </div>
         </div>
       </section>
 

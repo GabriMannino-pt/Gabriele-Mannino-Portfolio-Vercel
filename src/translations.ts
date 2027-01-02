@@ -197,6 +197,12 @@ export const copy = {
         'Claude Code in Action & Building with Claude API',
         'AI Fluency: Framework and Foundations (4D)',
       ],
+      oss: {
+        badge: 'OPEN-SOURCE · PR #677 MERGIATA (31 DIC 2026)',
+        title: 'rajudandigam/agent-inspect — mcp-declined-approval',
+        desc: 'Ricetta offline approvata e mergiata al primo colpo: dimostra come provare che un tool MCP Tier 3 rifiutato non abbia mai eseguito il driver, combinando outcome wrapMcpClient e verifica sul confine di esecuzione (stesso driver per controllo approvato).',
+        cta: 'Vedi PR #677 Mergiata',
+      },
     },
     contact: {
       kicker: '05 / Contatti',
@@ -210,7 +216,7 @@ export const copy = {
       github: 'GitHub',
       cvIt: 'Scarica CV Italiano (PDF)',
       cvEn: 'Download English CV (PDF)',
-      footer: '© 2026 Gabriele Mannino · Costruito con Vite + TypeScript · Zero tracking pesanti, pronto per Vercel.',
+      footer: '© 2027 Gabriele Mannino · Costruito con Vite + TypeScript · Zero tracking pesanti, pronto per Vercel.',
     },
   },
   en: {
@@ -409,6 +415,12 @@ export const copy = {
         'Claude Code in Action & Building with Claude API',
         'AI Fluency: Framework and Foundations (4D)',
       ],
+      oss: {
+        badge: 'OPEN-SOURCE · MERGED PR #677 (31 DEC 2026)',
+        title: 'rajudandigam/agent-inspect — mcp-declined-approval',
+        desc: 'Offline recipe approved and merged cleanly on first review: proves a declined Tier-3 MCP tool never executed the driver by combining wrapMcpClient outcome evidence with execution-side assertions and an approved control on the same driver.',
+        cta: 'View Merged PR #677',
+      },
     },
     contact: {
       kicker: '05 / Contact',
@@ -422,7 +434,7 @@ export const copy = {
       github: 'GitHub',
       cvIt: 'Scarica CV Italiano (PDF)',
       cvEn: 'Download English CV (PDF)',
-      footer: '© 2026 Gabriele Mannino · Built with Vite + TypeScript · Fast, lightweight, Vercel-ready.',
+      footer: '© 2027 Gabriele Mannino · Built with Vite + TypeScript · Fast, lightweight, Vercel-ready.',
     },
   },
 } as const;
